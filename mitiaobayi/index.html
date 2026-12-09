@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜祧官网_蜜祧鲜制果饮_蜜祧城市门店</title>
+<meta name="description" content="蜜祧官网，主打鲜果现制茶饮与季节限定果饮，覆盖城市门店、招牌产品、时令果单与会员服务，还原每一颗鲜果的清甜本味。">
+<meta name="keywords" content="蜜祧,蜜祧官网,鲜制果饮,蜜祧门店,季节限定果饮">
+<link rel="canonical" href="https://www.mitao.example.com/">
+<meta property="og:title" content="蜜祧官网_蜜祧鲜制果饮_蜜祧城市门店">
+<meta property="og:description" content="蜜祧以鲜果现制为核心，提供季节限定果饮、城市门店与会员权益，让清甜果香随时抵达。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "蜜祧",
+  "url": "https://www.mitao.example.com/",
+  "description": "蜜祧是专注鲜果现制的果饮品牌，提供季节限定果饮与城市门店服务。",
+  "slogan": "把一整季的鲜果，留在这一杯",
+  "foundingDate": "2016",
+  "areaServed": "中国",
+  "sameAs": ["https://www.mitao.example.com/"]
+}
+</script>
+<style>
+:root{
+  --main:#0f7a6c;
+  --main-deep:#0a564c;
+  --accent:#f0a03c;
+  --accent-soft:#fdf0dc;
+  --ink:#17322e;
+  --ink-soft:#4c6661;
+  --line:#dcebe6;
+  --bg:#f4faf8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,122,108,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 5vw}
+@media(min-width:1024px){.wrap{padding:0 24px}}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;height:68px;
+}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.06em;
+  color:var(--main-deep);
+  display:flex;align-items:center;gap:8px;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:var(--accent);display:inline-block;
+}
+.nav-desktop{display:none;gap:26px;align-items:center}
+.nav-desktop a{
+  font-size:.95rem;color:var(--ink-soft);
+  padding:6px 2px;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.nav-desktop a:hover,.nav-desktop a:focus-visible{color:var(--main);border-color:var(--main)}
+.header-actions{display:flex;align-items:center;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:10px 20px;border-radius:999px;font-size:.92rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 6px 16px rgba(15,122,108,.28)}
+.btn-primary:hover{background:var(--main-deep);transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid var(--main);color:var(--main);background:transparent}
+.btn-ghost:hover{background:var(--main);color:#fff}
+.btn:focus-visible{outline:3px solid rgba(240,160,60,.6);outline-offset:2px}
+.menu-toggle{
+  display:inline-flex;flex-direction:column;gap:5px;
+  padding:10px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--main-deep);border-radius:2px;transition:.25s}
+.menu-toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle.active span:nth-child(2){opacity:0}
+.menu-toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{
+  display:none;flex-direction:column;
+  border-top:1px solid var(--line);
+  background:#fff;
+}
+.mobile-nav.open{display:flex}
+.mobile-nav a{
+  padding:14px 5vw;border-bottom:1px solid var(--line);
+  font-size:.98rem;color:var(--ink-soft);
+}
+.mobile-nav a:active{background:var(--bg)}
+@media(min-width:900px){
+  .nav-desktop{display:flex}
+  .menu-toggle{display:none}
+  .mobile-nav{display:none !important}
+}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  padding:56px 0 64px;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(240,160,60,.22),transparent 46%),
+    radial-gradient(circle at 6% 82%,rgba(15,122,108,.16),transparent 48%),
+    linear-gradient(180deg,#eef8f5 0%,var(--bg) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:38px;align-items:center}
+.hero-tag{
+  display:inline-block;padding:6px 16px;border-radius:999px;
+  background:var(--accent-soft);color:#a06517;
+  font-size:.82rem;font-weight:700;letter-spacing:.04em;margin-bottom:18px;
+}
+h1{
+  font-size:clamp(1.85rem,5.2vw,3.1rem);
+  line-height:1.28;font-weight:800;letter-spacing:-.01em;
+  color:var(--main-deep);
+}
+h1 em{font-style:normal;color:var(--accent);position:relative}
+.hero-lead{
+  margin-top:18px;font-size:clamp(.98rem,2.2vw,1.1rem);
+  color:var(--ink-soft);max-width:34em;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:26px;margin-top:34px}
+.hero-meta div strong{
+  display:block;font-size:1.5rem;color:var(--main);font-weight:800;line-height:1.3;
+}
+.hero-meta div span{font-size:.84rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:26px;box-shadow:var(--shadow);width:100%;
+  aspect-ratio:4/3.4;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-18px;
+  background:var(--main-deep);color:#fff;
+  border-radius:16px;padding:14px 20px;
+  font-size:.8rem;line-height:1.5;
+  box-shadow:0 12px 26px rgba(10,86,76,.32);
+  max-width:200px;
+}
+.hero-badge b{display:block;font-size:1.05rem;margin-bottom:2px}
+@media(min-width:860px){
+  .hero{padding:80px 0 92px}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:56px}
+}
+
+/* ============ Section base ============ */
+section{padding:64px 0}
+.section-head{max-width:720px;margin-bottom:38px}
+.eyebrow{
+  font-size:.8rem;font-weight:700;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;display:block;margin-bottom:10px;
+}
+h2{
+  font-size:clamp(1.45rem,3.6vw,2.1rem);
+  font-weight:800;color:var(--main-deep);line-height:1.35;letter-spacing:-.01em;
+}
+h3{font-size:1.05rem;font-weight:700;color:var(--main-deep);margin-bottom:8px}
+.section-desc{margin-top:14px;color:var(--ink-soft);font-size:.98rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ============ Feature cards ============ */
+.grid-cards{display:grid;grid-template-columns:1fr;gap:20px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;transition:transform .22s,box-shadow .22s,border-color .22s;
+  position:relative;overflow:hidden;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(15,122,108,.35)}
+.card .idx{
+  font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.1em;margin-bottom:12px;display:block;
+}
+.card p{font-size:.93rem;color:var(--ink-soft)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#a06517;font-weight:800;margin-bottom:14px;font-size:1.05rem;
+}
+@media(min-width:640px){.grid-cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.grid-cards{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ Menu (filter) ============ */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{
+  padding:8px 18px;border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;font-size:.88rem;font-weight:600;color:var(--ink-soft);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(240,160,60,.6);outline-offset:2px}
+.menu-grid{display:grid;grid-template-columns:1fr;gap:22px}
+.dish{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.dish:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.dish img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .4s}
+.dish:hover img{transform:scale(1.04)}
+.dish-body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.dish-top h3{margin:0;font-size:1.05rem}
+.price{color:var(--accent);font-weight:800;font-size:1rem;white-space:nowrap}
+.dish-body p{font-size:.9rem;color:var(--ink-soft)}
+.dish-foot{
+  display:flex;justify-content:space-between;align-items:center;
+  padding-top:12px;border-top:1px dashed var(--line);margin-top:auto;
+}
+.tag{font-size:.75rem;background:var(--bg);color:var(--main);padding:4px 10px;border-radius:999px;font-weight:600}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;font-size:.85rem;
+  color:var(--ink-soft);padding:6px 10px;border-radius:999px;transition:.2s;
+}
+.like-btn:hover{background:var(--accent-soft);color:#a06517}
+.like-btn.liked{color:#c43d3d;font-weight:700}
+.like-btn .heart{font-size:1rem;line-height:1}
+.menu-empty{
+  display:none;text-align:center;padding:36px;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.menu-empty.show{display:block}
+@media(min-width:640px){.menu-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.menu-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ Story / split ============ */
+.split{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split-text p{color:var(--ink-soft);font-size:.97rem;margin-bottom:14px}
+.tick-list{margin:20px 0 0;display:flex;flex-direction:column;gap:12px}
+.tick-list li{display:flex;gap:12px;font-size:.94rem;color:var(--ink)}
+.tick-list li::before{
+  content:"";flex:0 0 auto;width:18px;height:18px;margin-top:4px;border-radius:50%;
+  background:var(--main);position:relative;
+  background-image:linear-gradient(135deg,var(--main),#1aa88f);
+}
+.tick-list li::before{
+  content:"✓";color:#fff;font-size:.72rem;display:grid;place-items:center;font-weight:800;
+  line-height:1;padding-top:1px;
+}
+@media(min-width:860px){.split{grid-template-columns:1fr 1fr;gap:56px}}
+
+/* ============ Timeline / news ============ */
+.news-grid{display:grid;grid-template-columns:1fr;gap:18px}
+.news-item{
+  display:flex;gap:18px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:22px;transition:.22s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-date{
+  flex:0 0 62px;text-align:center;border-right:1px solid var(--line);padding-right:16px;
+}
+.news-date b{display:block;font-size:1.35rem;color:var(--main);font-weight:800;line-height:1.2}
+.news-date span{font-size:.78rem;color:var(--ink-soft)}
+.news-item h3{font-size:1rem;margin-bottom:6px}
+.news-item p{font-size:.9rem;color:var(--ink-soft)}
+@media(min-width:768px){.news-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* ============ Cities ============ */
+.city-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.city{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:18px;display:flex;justify-content:space-between;align-items:center;gap:10px;
+  transition:.2s;
+}
+.city:hover{border-color:var(--main);box-shadow:var(--shadow)}
+.city b{font-size:.98rem;color:var(--main-deep)}
+.city span{font-size:.82rem;color:var(--ink-soft)}
+.city .num{font-weight:800;color:var(--accent);font-size:1.05rem}
+@media(min-width:768px){.city-grid{grid-template-columns:repeat(4,1fr)}}
+
+/* ============ FAQ ============ */
+.faq-list{display:flex;flex-direction:column;gap:12px;max-width:860px}
+.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:18px 22px;text-align:left;font-size:.98rem;font-weight:700;color:var(--main-deep);
+}
+.faq-q:hover{background:var(--bg)}
+.faq-q:focus-visible{outline:3px solid rgba(240,160,60,.6);outline-offset:-4px}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:.9rem}
+.faq.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;padding:0 22px}
+.faq.open .faq-a{max-height:340px;padding:0 22px 20px}
+.faq-a p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ============ CTA band ============ */
+.cta-band{
+  background:linear-gradient(135deg,var(--main-deep),#128d7c 62%,#1aa88f);
+  color:#fff;border-radius:26px;padding:44px 28px;
+  display:grid;gap:26px;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;
+  border-radius:50%;background:rgba(240,160,60,.24);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,3.4vw,1.9rem);position:relative}
+.cta-band p{color:rgba(255,255,255,.86);font-size:.96rem;margin-top:10px;position:relative}
+.cta-band .btn-primary{background:var(--accent);color:#3a2508;box-shadow:0 8px 20px rgba(0,0,0,.22)}
+.cta-band .btn-primary:hover{background:#ffb455}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--main-deep)}
+.cta-actions{display:flex;flex-wrap:wrap;gap:14px;position:relative}
+@media(min-width:860px){.cta-band{grid-template-columns:1.4fr auto;padding:56px 52px}}
+
+/* ============ Footer ============ */
+.site-footer{background:var(--main-deep);color:rgba(255,255,255,.8);padding:52px 0 30px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:32px}
+.site-footer .logo{color:#fff}
+.site-footer p{font-size:.9rem;line-height:1.8;margin-top:12px;max-width:32em;color:rgba(255,255,255,.68)}
+.footer-col h4{font-size:.92rem;color:#fff;margin-bottom:14px;letter-spacing:.04em}
+.footer-col a{display:block;font-size:.88rem;color:rgba(255,255,255,.7);padding:5px 0;transition:.2s}
+.footer-col a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:36px;padding-top:22px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+  font-size:.82rem;color:rgba(255,255,255,.6);
+}
+@media(min-width:768px){.footer-grid{grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}}
+
+/* ============ Back to top & toast ============ */
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:70;
+  width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;font-size:1.1rem;
+  display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(10,86,76,.35);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:.28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--main-deep)}
+.to-top:focus-visible{outline:3px solid rgba(240,160,60,.7);outline-offset:2px}
+
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.88rem;z-index:90;opacity:0;visibility:hidden;transition:.28s;
+  box-shadow:0 12px 28px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="蜜祧官网首页"><span class="dot" aria-hidden="true"></span>蜜祧</a>
+    <nav class="nav-desktop" aria-label="主导航">
+      <a href="#origin">鲜果溯源</a>
+      <a href="#menu">招牌果单</a>
+      <a href="#craft">现制工艺</a>
+      <a href="#news">蜜祧动态</a>
+      <a href="#stores">城市门店</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary" href="#menu">查看果单</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开移动端导航" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+    <a href="#origin">鲜果溯源</a>
+    <a href="#menu">招牌果单</a>
+    <a href="#craft">现制工艺</a>
+    <a href="#news">蜜祧动态</a>
+    <a href="#stores">城市门店</a>
+    <a href="#faq">常见问题</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">鲜果现制 · 每一杯都有果肉</span>
+        <h1>蜜祧，把一整季的鲜果<br><em>留在这一杯里</em></h1>
+        <p class="hero-lead">蜜祧坚持当日鲜果、门店现制，从果园直送的门店果篮里挑选成熟度恰好的鲜果，萃出原汁、留足果肉，让每一杯蜜祧都喝得到阳光果香与细腻层次。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#menu">浏览招牌果单</a>
+          <a class="btn btn-ghost" href="#stores">查找附近门店</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>26</strong><span>座城市鲜制门店</span></div>
+          <div><strong>9</strong><span>年鲜果现制经验</span></div>
+          <div><strong>12</strong><span>款当季限定果饮</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=900&q=70" alt="蜜祧门店现制鲜果茶饮，杯中加入鲜果与冰块" loading="eager" width="900" height="760">
+        <figcaption class="hero-badge"><b>当日鲜果</b>清晨到店，当天用完</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 鲜果溯源 -->
+  <section id="origin" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Fruit Origin</span>
+        <h2>鲜果溯源：蜜祧只等果子刚好成熟的那几天</h2>
+        <p class="section-desc">蜜祧的果单不是固定的，它跟着产区的成熟节奏走。春看闽南青梅，夏看岭南荔枝，秋看赣南脐橙，冬看海南金桔。蜜祧与产地合作社签订分批采摘计划，让鲜果在糖酸比最平衡的阶段离枝。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <span class="idx">01 / 产地</span>
+          <h3>分批采摘，只取成熟度达标的果</h3>
+          <p>蜜祧在核心产区实行分三批采摘，每批间隔五到七天，避开雨天与高温时段。果农按外观、硬度、糖度三重标准分拣，未达标的果子不进入蜜祧的果筐。</p>
+        </article>
+        <article class="card">
+          <span class="idx">02 / 冷链</span>
+          <h3>8 小时冷链，果香不落地</h3>
+          <p>从产区集货点到城市仓，蜜祧全程 4℃ 至 8℃ 控温运输，到店后按果种分区分筐存放，做到先进先出，避免果品在门店积压。</p>
+        </article>
+        <article class="card">
+          <span class="idx">03 / 门店</span>
+          <h3>当日鲜切，不隔夜使用</h3>
+          <p>蜜祧门店每日两次鲜切备料，上午与下午各一次。鲜切果肉标注时间贴，超时即下架，这也是蜜祧果饮喝起来清爽不闷的原因。</p>
+        </article>
+        <article class="card">
+          <span class="idx">04 / 风味</span>
+          <h3>不靠香精，靠果子本身说话</h3>
+          <p>蜜祧的果饮风味来自鲜果与冷萃茶底的自然融合，果酸与茶多酚互相衬托，甜度可调，冰块可调，尽量把选择权交回给喝的人。</p>
+        </article>
+        <article class="card">
+          <span class="idx">05 / 品控</span>
+          <h3>每批次留样，接受门店抽检</h3>
+          <p>蜜祧对每批到店鲜果留样记录，门店督导按周抽检果品状态与出品标准，出现风味偏差的门店会暂停该果种供应并重新配送。</p>
+        </article>
+        <article class="card">
+          <span class="idx">06 / 可持续</span>
+          <h3>果皮果渣有去处</h3>
+          <p>蜜祧门店将果皮果渣集中交付本地堆肥合作方，减少厨余混投；自带杯顾客可享专属优惠，鼓励更轻量的日常饮用方式。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 招牌果单（筛选 + 点赞） -->
+  <section id="menu">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Signature Menu</span>
+        <h2>招牌果单：按季节与风味挑选你的那一杯</h2>
+        <p class="section-desc">以下为蜜祧当季在售的主要果饮，按风味与果种分类。点击标签可筛选，点按爱心可以给喜欢的果饮加一票，热度会在页面内即时更新。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="果单分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="fruit">鲜果茶</button>
+        <button class="chip" data-filter="milk">果奶</button>
+        <button class="chip" data-filter="tea">纯茶果香</button>
+        <button class="chip" data-filter="season">季节限定</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <article class="dish" data-cat="fruit">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=70" alt="蜜祧满杯鲜橙果茶，杯中有橙片与果肉" loading="lazy" width="700" height="480">
+          <div class="dish-body">
+            <div class="dish-top"><h3>满杯鲜橙果茶</h3><span class="price">¥22</span></div>
+            <p>整颗鲜橙现切现压，果肉与冷萃绿茶同杯，酸甜明亮，是蜜祧常年销量靠前的一杯。</p>
+            <div class="dish-foot">
+              <span class="tag">鲜果茶</span>
+              <button class="like-btn" data-likes="1284"><span class="heart" aria-hidden="true">♡</span><span class="num">1284</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="fruit">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=70" alt="蜜祧荔枝青提果饮，杯中可见荔枝果肉与青提" loading="lazy" width="700" height="480">
+          <div class="dish-body">
+            <div class="dish-top"><h3>荔枝青提鲜果饮</h3><span class="price">¥26</span></div>
+            <p>岭南荔枝与阳光青提双果搭配，果香清透，甜感来自果肉本身，适合午后微渴的时候。</p>
+            <div class="dish-foot">
+              <span class="tag">鲜果茶</span>
+              <button class="like-btn" data-likes="962"><span class="heart" aria-hidden="true">♡</span><span class="num">962</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="milk">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=70" alt="蜜祧芒果果奶饮品，杯壁挂有芒果果泥" loading="lazy" width="700" height="480">
+          <div class="dish-body">
+            <div class="dish-top"><h3>芒果鲜果奶</h3><span class="price">¥24</span></div>
+            <p>厚切芒果打成果泥，与鲜奶低速搅匀，口感绵密又不失果肉颗粒，甜度可选三分。</p>
+            <div class="dish-foot">
+              <span class="tag">果奶</span>
+              <button class="like-btn" data-likes="1103"><span class="heart" aria-hidden="true">♡</span><span class="num">1103</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="tea">
+          <img src="https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?auto=format&fit=crop&w=700&q=70" alt="蜜祧柠檬果香纯茶，玻璃杯中有柠檬片与茶汤" loading="lazy" width="700" height="480">
+          <div class="dish-body">
+            <div class="dish-top"><h3>手锤柠檬果香茶</h3><span class="price">¥18</span></div>
+            <p>香水柠檬手锤出香，配冷萃乌龙茶底，入口先是柠檬皮油香，再是茶汤回甘。</p>
+            <div class="dish-foot">
+              <span class="tag">纯茶果香</span>
+              <button class="like-btn" data-likes="1488"><span class="heart" aria-hidden="true">♡</span><span class="num">1488</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="season">
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=700&q=70" alt="蜜祧冬季金桔鲜果饮，杯中金桔切半与温热茶汤" loading="lazy" width="700" height="480">
+          <div class="dish-body">
+            <div class="dish-top"><h3>金桔暖果茶</h3><span class="price">¥21</span></div>
+            <p>海南金桔对半切开轻压，配紅茶温饮，果酸与茶香都更柔和，冬季限时供应。</p>
+            <div class="dish-foot">
+              <span class="tag">季节限定</span>
+              <button class="like-btn" data-likes="736"><span class="heart" aria-hidden="true">♡</span><span class="num">736</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="season">
+          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=70" alt="蜜祧青梅气泡果饮，杯中有青梅与气泡" loading="lazy" width="700" height="480">
+          <div class="dish-body">
+            <div class="dish-top"><h3>青梅气泡果饮</h3><span class="price">¥23</span></div>
+            <p>闽南青梅腌制出汁，加气泡水与少量绿茶，清爽解腻，适合搭配重口味餐食。</p>
+            <div class="dish-foot">
+              <span class="tag">季节限定</span>
+              <button class="like-btn" data-likes="845"><span class="heart" aria-hidden="true">♡</span><span class="num">845</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="menu-empty" id="menuEmpty">该分类暂未上线果饮，试试其他分类，或到门店询问当季隐藏款。</p>
+    </div>
+  </section>
+
+  <!-- 现制工艺 -->
+  <section id="craft" class="alt-bg">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=70" alt="蜜祧店员在操作台鲜切水果并制作果饮" loading="lazy" width="900" height="720">
+      <div class="split-text">
+        <span class="eyebrow">Craft</span>
+        <h2>现制工艺：一杯蜜祧的四个步骤</h2>
+        <p>蜜祧的出品节奏被拆成四步：选果、鲜切、萃取、拼杯。每一步都有可追溯的操作标准，店员上岗前需通过出品考核，门店每月还要接受一次盲测。</p>
+        <p>蜜祧不使用浓缩果浆替代鲜果，也不以甜味掩盖果品本身的不足。果饮的甜度、冰量、茶底都开放调整，让同一款果单可以适配不同口味偏好。</p>
+        <ul class="tick-list">
+          <li>选果：按果种、成熟度、外观三重标准筛选，坏果整颗弃用。</li>
+          <li>鲜切：定时鲜切、标注时间，超过保鲜时限即下架。</li>
+          <li>萃取：茶底分段萃取，避免久泡发涩，果香更清。</li>
+          <li>拼杯：果肉与果汁分层加入，出杯前复核甜度与冰量。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2>蜜祧动态：产季、门店与新品的三两事</h2>
+        <p class="section-desc">这里记录蜜祧近期的果单调整、门店计划与产地走访，想第一时间知道当季果饮什么时候上，可以从这里看起。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <div class="news-date"><b>12</b><span>12月</span></div>
+          <div>
+            <h3>金桔暖果茶回归，冬季果单同步更新</h3>
+            <p>海南金桔进入采收期，蜜祧冬季果单新增两款温饮，门店同步上线可调温热选项。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11</b><span>11月</span></div>
+          <div>
+            <h3>蜜祧第 26 城门店落地，城市果单差异化</h3>
+            <p>新门店结合当地果品供应，推出城市限定搭配，部分果饮仅在本地门店供应。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>10</b><span>10月</span></div>
+          <div>
+            <h3>产地走访：赣南脐橙的分批采摘记录</h3>
+            <p>蜜祧品控团队完成脐橙产区秋季走访，确认下一季鲜果的糖酸比与到店节奏。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>09</b><span>9月</span></div>
+          <div>
+            <h3>自带杯优惠升级，门店回收果渣堆肥</h3>
+            <p>蜜祧扩大自带杯适用范围，并与本地堆肥机构合作处理门店果皮果渣。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 门店 -->
+  <section id="stores" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Stores</span>
+        <h2>城市门店：让鲜果离你更近一点</h2>
+        <p class="section-desc">蜜祧门店优先选择采光充足、动线清晰的街区位置。以下城市均已开设鲜制门店，具体营业时间与当季果单以门店公示为准。</p>
+      </div>
+      <div class="city-grid">
+        <div class="city"><b>杭州</b><span class="num">6 店</span></div>
+        <div class="city"><b>上海</b><span class="num">5 店</span></div>
+        <div class="city"><b>广州</b><span class="num">4 店</span></div>
+        <div class="city"><b>成都</b><span class="num">3 店</span></div>
+        <div class="city"><b>南京</b><span class="num">2 店</span></div>
+        <div class="city"><b>武汉</b><span class="num">2 店</span></div>
+        <div class="city"><b>厦门</b><span class="num">2 店</span></div>
+        <div class="city"><b>深圳</b><span class="num">2 店</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p class="section-desc">关于鲜果供应、甜度调整与门店服务，这里整理了一些大家常问的问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">蜜祧的果饮为什么甜度可以调？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>蜜祧的甜度主要来自鲜果本身，额外糖分只作为补充。门店提供三分、五分、七分与标准四档甜度，冰块也可选去冰、少冰与正常冰，方便按自己的口味调整。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">当季限定果饮会一直供应吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不会。季节限定果饮跟随产区成熟节奏上线，一般在果品采收期内供应。部分果饮因产季结束会暂时下架，下一季再回归，具体以上线公告为准。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">门店鲜切水果多久更换一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>蜜祧门店每日鲜切备料两次，鲜切果肉标注处理时间，超过保鲜时限即下架。不同果种的保鲜要求不同，门店会按果种分别执行时限标准。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">自带杯可以用于所有果饮吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>绝大多数果饮可以使用自带杯，但含气泡的果饮与需特定杯型呈现的限定果单可能受容器容量影响。具体可与门店店员确认，自带杯顾客可享专属优惠。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">城市限定果单为什么和官网不一样？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>蜜祧按当地鲜果供应情况安排果单，部分城市会加入本地特色果品。官网上展示的是全国在售主体果单，城市限定果单请以门店实际菜单为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把这一季的鲜果，带回你的日常</h2>
+          <p>关注蜜祧当季果单，第一时间了解新品上线与门店活动。想先尝一杯，就去离你最近的门店看看今天的果筐里有什么。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#menu">查看当季果单</a>
+          <button class="btn btn-ghost" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>蜜祧</a>
+        <p>蜜祧是专注鲜果现制的果饮品牌，以当日鲜果、门店现制为核心，提供季节限定果饮与城市门店服务，让每一杯都能喝到鲜果本身的清甜。</p>
+      </div>
+      <div class="footer-col">
+        <h4>了解蜜祧</h4>
+        <a href="#origin">鲜果溯源</a>
+        <a href="#craft">现制工艺</a>
+        <a href="#news">蜜祧动态</a>
+      </div>
+      <div class="footer-col">
+        <h4>果饮与服务</h4>
+        <a href="#menu">招牌果单</a>
+        <a href="#menu">季节限定</a>
+        <a href="#stores">城市门店</a>
+      </div>
+      <div class="footer-col">
+        <h4>帮助</h4>
+        <a href="#faq">常见问题</a>
+        <button class="footer-link" id="copyLink" style="display:block;font-size:.88rem;color:rgba(255,255,255,.7);padding:5px 0;text-align:left">复制官网链接</button>
+        <a href="mailto:hello@mitao.example.com">联系蜜祧</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蜜祧官网 · 鲜果现制果饮品牌</span>
+      <span>本页内容为品牌展示，果单与门店信息以实际公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  toggle.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    toggle.classList.toggle('active', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起移动端导航' : '展开移动端导航');
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileNav.classList.remove('open');
+      toggle.classList.remove('active');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 果单筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var dishes = document.querySelectorAll('.dish');
+  var empty = document.getElementById('menuEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      dishes.forEach(function(d){
+        var match = (f === 'all' || d.getAttribute('data-cat') === f);
+        d.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      empty.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(btn.getAttribute('data-likes'), 10);
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-likes', n);
+      numEl.textContent = n;
+      heart.textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为你喜欢的果饮加一票' : '已取消点赞');
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享给朋友吧');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    } else {
+      showToast('分享链接：' + url);
+    }
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('蜜祧官网链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
